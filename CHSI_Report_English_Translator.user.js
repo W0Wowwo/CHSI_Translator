@@ -1,7 +1,7 @@
 // ==UserScript==
-// @name         学信网报告中英替换助手 (v1.11 稳定打印版)
+// @name         学信网报告中英替换助手 (v1.12 按钮健壮性)
 // @namespace    http://tampermonkey.net/
-// @version      1.10
+// @version      1.12
 // @description  自动提取学信网报告内容，支持双向编辑修改。回退打印功能以修复分页偏移问题，紧凑化UI，保留数据本地缓存和日期转换功能。
 // @author       Gemini/wow
 // @match        *://www.chsi.com.cn/xlcx/*
